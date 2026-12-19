@@ -3,7 +3,7 @@
 <img src="logo.png" alt="Baby Santa logo" width="300" />
 
 # Baby Santa
-> A simple clock with a precise local-time display and a quiet Pomodoro focus timer, wrapped in a minimal black interface with a little red Santa hat.
+** A simple clock with a precise local-time display and a quiet Pomodoro focus timer, wrapped in a minimal black interface with a little red Santa hat.**
 
 [![Live Demo](https://img.shields.io/badge/demo-babysanta--rose.vercel.app-e11d48?logo=vercel&logoColor=white)](https://babysanta-rose.vercel.app)
 [![Node.js 18+](https://img.shields.io/badge/node-18+-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
@@ -17,7 +17,6 @@
 </div>
 
 ---
-> A simple clock with a precise local-time display and a quiet Pomodoro focus timer, wrapped in a minimal black interface with a little red Santa hat.
 
 **Live demo:** https://babysanta-rose.vercel.app/
 
