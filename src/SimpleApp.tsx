@@ -247,7 +247,7 @@ export default function SimpleApp() {
       </main>
 
       <footer className="creator-credit">
-        <span>Created by</span>
+        <span>Made by</span>
         <a
           href="https://github.com/NischalBhusal"
           target="_blank"
