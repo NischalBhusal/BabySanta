@@ -1,6 +1,6 @@
 # 🎅 Baby Santa
 
-![TaskWeaver Logo](./public/favion.svg)
+![BabySanta Logo](./logo.png)
 
 A simple clock with a precise local-time display and a quiet Pomodoro focus timer, wrapped in a minimal black interface with a little red Santa-hat mark.
 
