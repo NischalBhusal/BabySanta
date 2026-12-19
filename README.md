@@ -1,8 +1,10 @@
 # 🎅 Baby Santa
 
+![TaskWeaver Logo](./public/favion.svg)
+
 A simple clock with a precise local-time display and a quiet Pomodoro focus timer, wrapped in a minimal black interface with a little red Santa-hat mark.
 
-**Live demo:** https://babysanta.vercel.app/
+**Live demo:** https://babysanta-rose.vercel.app/
 
 ## Features
 
