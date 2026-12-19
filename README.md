@@ -1,10 +1,23 @@
+<div align="center">
+
+<img src="logo.png" alt="Baby Santa logo" width="300" />
+
 # Baby Santa
+> A simple clock with a precise local-time display and a quiet Pomodoro focus timer, wrapped in a minimal black interface with a little red Santa hat.
 
-<p align="center">
-  <img src="./logo.png" alt="BabySanta Logo" width="260">
-</p>
+[![Live Demo](https://img.shields.io/badge/demo-babysanta--rose.vercel.app-e11d48?logo=vercel&logoColor=white)](https://babysanta-rose.vercel.app)
+[![Node.js 18+](https://img.shields.io/badge/node-18+-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/NischalBhusal/BabySanta/pulls)
 
-> A simple clock with a precise local-time display and a quiet Pomodoro focus timer, wrapped in a minimal black interface with a little red Santa-hat mark.
+[Live Demo](https://babysanta-rose.vercel.app) · [Report a Bug](https://github.com/NischalBhusal/BabySanta/issues) · [Request a Feature](https://github.com/NischalBhusal/BabySanta/issues)
+
+</div>
+
+---
+> A simple clock with a precise local-time display and a quiet Pomodoro focus timer, wrapped in a minimal black interface with a little red Santa hat.
 
 **Live demo:** https://babysanta-rose.vercel.app/
 
