@@ -4,7 +4,7 @@
   <img src="./logo.png" alt="BabySanta Logo" width="260">
 </p>
 
-A simple clock with a precise local-time display and a quiet Pomodoro focus timer, wrapped in a minimal black interface with a little red Santa-hat mark.
+> A simple clock with a precise local-time display and a quiet Pomodoro focus timer, wrapped in a minimal black interface with a little red Santa-hat mark.
 
 **Live demo:** https://babysanta-rose.vercel.app/
 
