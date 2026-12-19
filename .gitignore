@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+.npm-cache
+.vite
+*.local
+.DS_Store
+test-results
+playwright-report
+coverage
+*.tsbuildinfo
+
