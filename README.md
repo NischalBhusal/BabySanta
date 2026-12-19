@@ -26,8 +26,8 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/NischalBhusal/babysanta.git
-cd babysanta
+git clone https://github.com/NischalBhusal/BabySanta.git
+cd BabySanta
 
 # Install dependencies
 npm install
