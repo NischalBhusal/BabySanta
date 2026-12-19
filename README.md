@@ -1,6 +1,8 @@
-# 🎅 Baby Santa
+# Baby Santa
 
-![BabySanta Logo](./logo.png)
+<p align="center">
+  <img src="./logo.png" alt="BabySanta Logo" width="120">
+</p>
 
 A simple clock with a precise local-time display and a quiet Pomodoro focus timer, wrapped in a minimal black interface with a little red Santa-hat mark.
 
